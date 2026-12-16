@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 9e71199651e0a7a4fb1b816ccc321068
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1513129406923360417
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_0
+  - first:
+      213: -6535059692185685939
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_1
+  - first:
+      213: -6691194590289188211
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_2
+  - first:
+      213: -3789829386912612092
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_3
+  - first:
+      213: 5036800747504561225
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_4
+  - first:
+      213: 2110647399988825918
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_5
+  - first:
+      213: 2842550585843687862
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_6
+  - first:
+      213: -5556360588506409457
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_7
+  - first:
+      213: -7451326400853975660
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_8
+  - first:
+      213: -313984780106641889
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_9
+  - first:
+      213: -4672102434793750380
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_10
+  - first:
+      213: -2784043444514728131
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_11
+  - first:
+      213: -2552891574224725976
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_12
+  - first:
+      213: -4689692983809431797
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_13
+  - first:
+      213: 5776000491814475486
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_14
+  - first:
+      213: -1973764159886661002
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_15
+  - first:
+      213: -703292290166613384
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_16
+  - first:
+      213: -3254080176851476513
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_17
+  - first:
+      213: 627197986910394615
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_18
+  - first:
+      213: 8081173346654098417
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_19
+  - first:
+      213: 2438007435030254235
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_20
+  - first:
+      213: -85047836421867684
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_21
+  - first:
+      213: 5079784007539473254
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_22
+  - first:
+      213: 8957905091744543253
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_23
+  - first:
+      213: 1677997868925197310
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_24
+  - first:
+      213: 5820653295390028631
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_25
+  - first:
+      213: -8021696234704483431
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_26
+  - first:
+      213: -2141533876304559038
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_27
+  - first:
+      213: 6812499301612877706
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_28
+  - first:
+      213: 5115093986487034858
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_29
+  - first:
+      213: 178586300863470127
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_30
+  - first:
+      213: 1754797620670063631
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_31
+  - first:
+      213: -8273675491576760508
+    second: pngtree-traffic-lights-cartoon-png-image_7286876_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57b22142d8400be0800000000000000
+      internalID: -1513129406923360417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 13
+        width: 523
+        height: 1180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d407c4d85ddce45a0800000000000000
+      internalID: -6535059692185685939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_2
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a2ccab8f91423a0800000000000000
+      internalID: -6691194590289188211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1090
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401ccb18042d76bc0800000000000000
+      internalID: -3789829386912612092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_4
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1008
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c6e6ff79f46e540800000000000000
+      internalID: 5036800747504561225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_5
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1045
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f8f6aa0a68a4d10800000000000000
+      internalID: 2110647399988825918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_6
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 947
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1aa4582b4c27720800000000000000
+      internalID: 2842550585843687862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_7
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 978
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06581ecb77d3e2b0800000000000000
+      internalID: -5556360588506409457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_8
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 862
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ddb930e12979890800000000000000
+      internalID: -7451326400853975660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_9
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 862
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e4ddc818084abf0800000000000000
+      internalID: -313984780106641889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_10
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 614
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49081e3e69b592fb0800000000000000
+      internalID: -4672102434793750380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_11
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 786
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37d17adc371d59d0800000000000000
+      internalID: -2784043444514728131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_12
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 811
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8285f3893ae429cd0800000000000000
+      internalID: -2552891574224725976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_13
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 728
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07a56a041ddaeeb0800000000000000
+      internalID: -4689692983809431797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_14
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 766
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6551148d9782050800000000000000
+      internalID: 5776000491814475486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_15
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 668
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67aee8b34f7cb94e0800000000000000
+      internalID: -1973764159886661002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 699
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a195763676d36f0800000000000000
+      internalID: -703292290166613384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_17
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 345
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf902ce15f27d2d0800000000000000
+      internalID: -3254080176851476513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_18
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 464
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f852adfe3144b800800000000000000
+      internalID: 627197986910394615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_19
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 489
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f31ca7c758162070800000000000000
+      internalID: 8081173346654098417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_20
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 407
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b925db458da85d120800000000000000
+      internalID: 2438007435030254235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_21
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 444
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57b8218179d1def0800000000000000
+      internalID: -85047836421867684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_22
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 346
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bb91914a40f7640800000000000000
+      internalID: 5079784007539473254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 377
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512b81d483fd05c70800000000000000
+      internalID: 8957905091744543253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_24
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 261
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb162fdb22794710800000000000000
+      internalID: 1677997868925197310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_25
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 261
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753fd60455d17c050800000000000000
+      internalID: 5820653295390028631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_26
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 13
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bc95a76c53da090800000000000000
+      internalID: -8021696234704483431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_27
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 185
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244c66c294eb742e0800000000000000
+      internalID: -2141533876304559038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_28
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 210
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a877b39450cda8e50800000000000000
+      internalID: 6812499301612877706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_29
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 127
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3eb4931e67cf640800000000000000
+      internalID: 5115093986487034858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_30
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 165
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ad7b06b477a7200800000000000000
+      internalID: 178586300863470127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_31
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 67
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f046db0832b4a5810800000000000000
+      internalID: 1754797620670063631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-traffic-lights-cartoon-png-image_7286876_32
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 98
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44736b9e9fffd2d80800000000000000
+      internalID: -8273675491576760508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-traffic-lights-cartoon-png-image_7286876_0: -1513129406923360417
+      pngtree-traffic-lights-cartoon-png-image_7286876_1: -6535059692185685939
+      pngtree-traffic-lights-cartoon-png-image_7286876_10: -4672102434793750380
+      pngtree-traffic-lights-cartoon-png-image_7286876_11: -2784043444514728131
+      pngtree-traffic-lights-cartoon-png-image_7286876_12: -2552891574224725976
+      pngtree-traffic-lights-cartoon-png-image_7286876_13: -4689692983809431797
+      pngtree-traffic-lights-cartoon-png-image_7286876_14: 5776000491814475486
+      pngtree-traffic-lights-cartoon-png-image_7286876_15: -1973764159886661002
+      pngtree-traffic-lights-cartoon-png-image_7286876_16: -703292290166613384
+      pngtree-traffic-lights-cartoon-png-image_7286876_17: -3254080176851476513
+      pngtree-traffic-lights-cartoon-png-image_7286876_18: 627197986910394615
+      pngtree-traffic-lights-cartoon-png-image_7286876_19: 8081173346654098417
+      pngtree-traffic-lights-cartoon-png-image_7286876_2: -6691194590289188211
+      pngtree-traffic-lights-cartoon-png-image_7286876_20: 2438007435030254235
+      pngtree-traffic-lights-cartoon-png-image_7286876_21: -85047836421867684
+      pngtree-traffic-lights-cartoon-png-image_7286876_22: 5079784007539473254
+      pngtree-traffic-lights-cartoon-png-image_7286876_23: 8957905091744543253
+      pngtree-traffic-lights-cartoon-png-image_7286876_24: 1677997868925197310
+      pngtree-traffic-lights-cartoon-png-image_7286876_25: 5820653295390028631
+      pngtree-traffic-lights-cartoon-png-image_7286876_26: -8021696234704483431
+      pngtree-traffic-lights-cartoon-png-image_7286876_27: -2141533876304559038
+      pngtree-traffic-lights-cartoon-png-image_7286876_28: 6812499301612877706
+      pngtree-traffic-lights-cartoon-png-image_7286876_29: 5115093986487034858
+      pngtree-traffic-lights-cartoon-png-image_7286876_3: -3789829386912612092
+      pngtree-traffic-lights-cartoon-png-image_7286876_30: 178586300863470127
+      pngtree-traffic-lights-cartoon-png-image_7286876_31: 1754797620670063631
+      pngtree-traffic-lights-cartoon-png-image_7286876_32: -8273675491576760508
+      pngtree-traffic-lights-cartoon-png-image_7286876_4: 5036800747504561225
+      pngtree-traffic-lights-cartoon-png-image_7286876_5: 2110647399988825918
+      pngtree-traffic-lights-cartoon-png-image_7286876_6: 2842550585843687862
+      pngtree-traffic-lights-cartoon-png-image_7286876_7: -5556360588506409457
+      pngtree-traffic-lights-cartoon-png-image_7286876_8: -7451326400853975660
+      pngtree-traffic-lights-cartoon-png-image_7286876_9: -313984780106641889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
